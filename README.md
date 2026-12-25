@@ -303,3 +303,12 @@ The script prints all login credentials to the console.
 - Rate limiting (10 req/min) is applied to the login endpoint.
 
 > This application is for educational/development purposes and has not undergone a formal security audit. It should not be deployed to production or used to handle real financial data without independent security review.
+## Future Improvements
+
+- Email notifications
+- Deploy online
+
+## Author
+
+*Kashish Kondalkar*
+GitHub: [kashishkondalkar34-cmyk](https://github.com/kashishkondalkar34-cmyk)
